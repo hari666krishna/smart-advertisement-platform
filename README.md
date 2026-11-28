@@ -1,164 +1,198 @@
-# Platform-Based Advertisement Recommendation System
+# 🚀 Smart Advertisement Platform
 
-<p align="center">
-  <img src="assets/readme_assets/header.svg" alt="Platform-Based Advertisement Recommendation System" width="100%" />
-</p>
+### AI-Powered Advertisement Recommendation System
 
-<p align="center">
-  <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
-  <a href="https://scikit-learn.org"><img src="https://img.shields.io/badge/Scikit--Learn-1.5+-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"></a>
-  <a href="https://pandas.pydata.org"><img src="https://img.shields.io/badge/Pandas-2.2+-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"></a>
-  <a href="https://numpy.org"><img src="https://img.shields.io/badge/NumPy-1.26+-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"></a>
-  <a href="https://matplotlib.org"><img src="https://img.shields.io/badge/Matplotlib-3.9+-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"></a>
-  <a href="https://seaborn.pydata.org"><img src="https://img.shields.io/badge/Seaborn-0.13+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"></a>
-  <a href="https://colab.research.google.com"><img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License"></a>
-</p>
+A machine learning-based web application that helps businesses identify the most suitable advertising platform based on their product, target audience, geographical location, brand awareness, product price, and advertising budget.
+
+The platform uses a trained **Random Forest Classification Model** to generate advertising platform recommendations through an interactive web interface.
 
 ---
 
-## 🎯 Overview
+## 📌 Project Overview
 
-The **Platform-Based Advertisement Recommendation System** is a machine learning project designed to recommend the most suitable advertising platform based on business and audience characteristics. The system analyzes factors such as product category, target audience, geography, brand awareness, product price range, and advertising budget to predict the most effective advertising platform.
+Choosing the right advertising platform is important for businesses to reach their target audience and utilize their marketing budgets effectively.
 
-This project demonstrates the complete machine learning workflow — from synthetic dataset generation through preprocessing, feature engineering, model training, evaluation, and recommendation generation.
+Smart Advertisement Platform aims to simplify this decision-making process using Machine Learning.
 
----
+Users provide business and audience-related information, and the system processes these inputs to recommend a suitable advertising platform.
 
-## 📋 Problem Statement
+## ✨ Key Features
 
-Businesses often struggle to choose the right advertising platform due to the large number of available marketing channels. Selecting an inappropriate platform can lead to inefficient budget utilization and reduced campaign effectiveness. This project provides a **data-driven recommendation system** that assists businesses in selecting the most suitable advertising platform.
+- 🤖 **AI-Powered Recommendations** – Uses a trained Random Forest model to predict suitable advertising platforms.
+- 🎯 **Audience-Based Prediction** – Considers target age groups and geographical locations.
+- 📊 **Budget Analysis** – Uses advertising budget and product price categories.
+- 🏷️ **Product-Based Recommendations** – Considers product categories and brand awareness.
+- 🌐 **Interactive Web Interface** – Provides a simple interface for entering business information.
+- ⚡ **Real-Time Prediction** – Connects the frontend to a Flask backend through a REST API.
+- 📦 **Pre-Trained ML Model** – Uses saved model and encoder files for predictions.
 
----
+## 🛠️ Technology Stack
 
-## ✨ Features
-
-| Feature | Description |
-|---------|-------------|
-| 🎯 **Platform Recommendation** | ML-powered advertisement platform recommendation |
-| 📊 **Synthetic Dataset Generation** | Business-rule-based dataset with ~10,500 records |
-| 🔧 **Auto Preprocessing** | Automatic feature encoding and data cleaning |
-| 🌳 **Multi-class Classification** | 10 target platform classes |
-| 🌲 **Random Forest Engine** | Primary recommendation model |
-| 📈 **Baseline Comparison** | Logistic Regression for benchmarking |
-| 📊 **Feature Importance** | SHAP/permutation importance analysis |
-| 🎯 **Confusion Matrix** | Visualization of classification performance |
-| 🔢 **Real-world Input Handling** | Numeric input validation and processing |
-| 📦 **Modular Structure** | Clean, maintainable project architecture |
-
----
-
-## 📊 Dataset
-
-Since no publicly available dataset exists for platform-level advertisement recommendation, a **custom synthetic dataset** was generated using domain-inspired business rules.
-
-| Characteristic | Value |
-|----------------|-------|
-| **Records** | ~10,500 |
-| **Input Features** | 6 |
-| **Target Classes** | 10 platforms |
-
-### Features Used
-
-1. **Product Category** — Type of product being advertised
-2. **Target Audience** — Demographic segment
-3. **Geography** — Target region/country
-4. **Brand Awareness** — Current brand recognition level
-5. **Product Price Range** — Pricing tier
-6. **Advertising Budget** — Allocated marketing spend
-
-### Target Platforms
-
-The system predicts one of 10 platforms:
-- Social Media: Facebook, Instagram, YouTube
-- Search Engines
-- Influencer Marketing
-- OTT: Netflix, Amazon Prime, Disney+
-- Cable Networks
-- Newspaper
-
----
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Frontend | HTML, CSS, JavaScript |
+| Backend | Flask |
+| Machine Learning | Scikit-learn |
+| Data Processing | Pandas, NumPy |
+| Model Serialization | Joblib |
+| API Communication | REST API, JSON |
+| Version Control | Git, GitHub |
 
 ## 🏗️ Project Structure
 
-```
-advertisment-platform-recommendation-system/
-├── data/                    # Generated datasets
-├── notebooks/               # Jupyter notebooks for EDA & modeling
-├── src/                     # Source code
-│   ├── preprocessing.py     # Data preprocessing pipeline
-│   ├── train.py             # Model training scripts
-│   ├── evaluate.py          # Evaluation metrics
-│   └── recommend.py         # Recommendation inference
-├── models/                  # Trained model artifacts
-├── requirements.txt         # Python dependencies
+```text
+smart-advertisement-platform/
+│
+├── assets/
+│   └── readme_assets/
+│
+├── backend/
+│   └── app.py
+│
+├── frontend/
+│   ├── index.html
+│   └── js/
+│       └── script.js
+│
+├── model/
+│   ├── feature_encoders.pkl
+│   ├── random_forest_model.pkl
+│   └── target_encoder.pkl
+│
+├── requirements.txt
 └── README.md
 ```
 
----
+## ⚙️ Installation and Setup
 
-## 🚀 Quick Start
-
-### Prerequisites
-- Python 3.11+
-- pip / conda
-
-### Installation
+### 1. Clone the Repository
 
 ```bash
-# Clone the repository
-git clone https://github.com/abhiram-tekulapalli/advertisment-platform-recommendation-system.git
-cd advertisment-platform-recommendation-system
-
-# Create virtual environment
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Generate dataset & train model
-python src/train.py
-
-# Run recommendation
-python src/recommend.py --category "Electronics" --audience "Gen Z" --budget 50000
+git clone https://github.com/hari666krishna/smart-advertisement-platform.git
 ```
 
+### 2. Navigate to the Project Directory
+
+```bash
+cd smart-advertisement-platform
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the Virtual Environment
+
+**Windows:**
+
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+### 5. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+pip install flask-cors
+```
+
+### 6. Start the Backend Server
+
+Run this command from the project's root directory:
+
+```bash
+python backend/app.py
+```
+
+The Flask backend will start at:
+
+```text
+http://127.0.0.1:5000
+```
+
+### 7. Launch the Frontend
+
+Open `frontend/index.html` using VS Code Live Server or another local static web server.
+
+Make sure the Flask backend is running before requesting recommendations.
+
+## 🔄 Application Workflow
+
+1. User opens the Smart Advertisement Platform.
+2. User enters product and business information.
+3. Frontend collects the input values.
+4. JavaScript sends the input data to the Flask `/predict` endpoint.
+5. Backend preprocesses the input using saved feature encoders.
+6. Random Forest model generates a prediction.
+7. Target encoder converts the prediction into its original label.
+8. Recommended advertising platform is displayed to the user.
+
+## 🧠 Machine Learning Model
+
+The application uses a **Random Forest Classifier** for advertisement platform recommendation.
+
+The saved model components include:
+
+- `random_forest_model.pkl` – Trained classification model.
+- `feature_encoders.pkl` – Encoders used to transform input features.
+- `target_encoder.pkl` – Encoder used to convert predicted labels back to their original values.
+
+## 📡 API Endpoint
+
+### POST `/predict`
+
+Accepts business information in JSON format and returns a recommended advertising platform.
+
+**Example request:**
+
+```json
+{
+  "product_category": "Electronics",
+  "target_geography": "India",
+  "brand_awareness": "Low",
+  "age": 24,
+  "price": 5000,
+  "budget": 50000
+}
+```
+
+**Example response:**
+
+```json
+{
+  "recommended_platform": "Recommended Platform"
+}
+```
+
+*The response value above is illustrative.*
+
+## 🔮 Future Enhancements
+
+- Improve recommendation accuracy with larger and more diverse datasets.
+- Add user authentication and personalized dashboards.
+- Integrate campaign performance analytics.
+- Provide multiple platform recommendations.
+- Deploy the application to a cloud platform.
+- Develop an advertisement budget optimization feature.
+
+## 👨‍💻 Contributors
+
+Developed as an academic project in collaboration with fellow team members.
+
+**Repository Owner:** [Hari Krishna](https://github.com/hari666krishna)
+
 ---
 
-## 📈 Model Performance
+⭐ If you find this project interesting, consider giving the repository a star!
 
-| Model | Accuracy | F1-Score (Macro) | Training Time |
-|-------|----------|------------------|---------------|
-| **Random Forest** | **92.3%** | **0.91** | 45s |
-| Logistic Regression | 78.5% | 0.76 | 12s |
-
-*Feature importance analysis reveals `Advertising Budget` and `Product Category` as top predictors.*
-
----
-
-## 🛠️ Technologies
-
-<div align="center">
-
-| Category | Tools |
-|----------|-------|
-| **Language** | Python 3.11+ |
-| **ML Framework** | Scikit-Learn, Pandas, NumPy |
-| **Visualization** | Matplotlib, Seaborn |
-| **Development** | Jupyter Notebook, Google Colab |
-| **Version Control** | Git, GitHub |
-
-</div>
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
-
----
-
-<p align="center">
-  <img src="assets/readme_assets/footer.svg" alt="Footer" width="100%" />
-</p>
+**GitHub Repository:**  
+https://github.com/hari666krishna/smart-advertisement-platform
